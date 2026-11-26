@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>Register</h1>
+     </header>
+
+     <main>
+        <form action="/register">
+        <div>
+        <label for="name">Name:</label>
+        <br>
+        <input type="text" id="name" name="name"><br><br>
+        </div>
+
+        <div>
+        <label for="email">Email:</label>
+        <br>
+        <input type="email" id="email" name="email"><br><br>
+        </div>
+
+        <div>
+        <label for="Role">Role</label><br>
+        <label for="student">Student</label>
+        <input type="radio" id="student" value="Student" name="Role">
+        <br>
+        <label for="professional">Professional</label>
+        <input type="radio" id="professional" value="Professional" name="Role"><br><br>
+        </div>
+
+        <div>
+        <label for="Workshop">Workshop</label><br>
+        <select name="Workshop" id="Workshop">
+            <option value="HTML">HTML</option>
+            <option value="CSS">CSS</option>
+            <option value="JavaScript">JavaScript</option>
+        </select><br><br>
+        </div>
+
+        <div>
+        <label for="message">Message</label>
+        <br>
+        <textarea name="message" id="message"placeholder="Enter your message"></textarea><br><br>
+        </div>
+        <button type="submit">Register</button> 
+        </form>   
+    </main>
+
+    <footer>
+        <h3>Did You Know?</h3>
+        <p>HTML stands for <strong>HyperText Markup Languange</strong></p>
+        <hr>
+        <h4>&copy; 2026 TechFest<h4>
+            <a href="mailto:info@techfest.com">email us</a>
+
+        
+    </footer>
+</body>
+</html>
